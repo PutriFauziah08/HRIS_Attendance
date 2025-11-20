@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="fill_parent"
+    android:layout_height="fill_parent"
+    android:background="@color/colorAccent"
+    android:orientation="vertical"
+    tools:context=".BoardingActivity">
+
+    <ImageView
+        android:id="@+id/img_attendance1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:src="@drawable/img_attendance1"
+        android:layout_alignParentTop="true"
+        android:layout_above="@+id/btnSubmit"/>
+
+    <Button
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_alignParentBottom="true"
+        android:layout_marginLeft="24dp"
+        android:layout_marginRight="24dp"
+        android:layout_marginBottom="50dp"
+        android:text="Sign In"
+        android:textSize="16sp"
+        android:textColor="@color/black"
+        android:backgroundTint="@color/colorPrimaryDark"
+        />
+
+</RelativeLayout>

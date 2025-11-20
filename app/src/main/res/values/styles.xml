@@ -1,0 +1,70 @@
+<resources>
+    <style name="Theme.HRIS_Attendance" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@android:color/white</item>
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+
+    <style name="Theme.NoSplash" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowSplashScreenAnimatedIcon">@null</item>
+        <item name="android:windowSplashScreenBackground">@android:color/transparent</item>
+        <item name="android:windowSplashScreenBrandingImage">@null</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">@null</item>
+        <item name="android:windowDisablePreview">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+
+    <style name="CustomDatePickerTheme" parent="Theme.MaterialComponents.Light.Dialog">
+        <!-- Warna utama header kalender -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+
+        <!-- Warna tombol OK/BATAL -->
+        <item name="colorAccent">@color/colorPrimaryDark</item>
+
+        <!-- Gaya date picker -->
+        <item name="android:datePickerStyle">@style/CustomDatePickerStyle</item>
+    </style>
+
+    <style name="CustomDatePickerStyle" parent="@android:style/Widget.Material.DatePicker">
+        <!-- Warna background header -->
+        <item name="android:headerBackground">@color/colorPrimary</item>
+    </style>
+
+    <!-- Tema utama untuk TimePicker -->
+    <style name="CustomTimePickerTheme" parent="Theme.MaterialComponents.Light.Dialog">
+        <!-- Warna utama header -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+
+        <!-- Warna tombol OK/BATAL -->
+        <item name="colorAccent">@color/colorPrimaryDark</item>
+
+        <!-- Gaya time picker -->
+        <item name="android:timePickerStyle">@style/CustomTimePickerStyle</item>
+    </style>
+
+    <!-- Style detail untuk komponen TimePicker -->
+    <style name="CustomTimePickerStyle" parent="@android:style/Widget.Material.TimePicker">
+        <!-- Warna background header jam -->
+        <item name="android:headerBackground">@color/colorPrimary</item>
+        <!-- Warna teks jam terpilih -->
+        <item name="android:numbersSelectorColor">@color/colorPrimaryDark</item>
+        <!-- Warna teks umum -->
+        <item name="android:textColorPrimary">@color/black</item>
+    </style>
+
+    <style name="Theme.HRIS.DatePicker" parent="Theme.MaterialComponents.Light.Dialog">
+        <!-- Header kalender -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <!-- Tombol OK/Cancel -->
+        <item name="colorSecondary">@color/colorPrimaryDark</item>
+
+        <!-- MaterialDatePicker wajib ada -->
+        <item name="materialCalendarStyle">@style/Widget.MaterialComponents.MaterialCalendar</item>
+        <item name="materialCalendarFullscreenTheme">@style/ThemeOverlay.MaterialComponents.MaterialCalendar.Fullscreen</item>
+    </style>
+
+
+
+
+</resources>

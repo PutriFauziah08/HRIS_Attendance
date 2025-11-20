@@ -1,0 +1,13 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+
+    <!-- Transparan di dalamnya -->
+    <solid android:color="@android:color/transparent" />
+
+    <!-- Garis tepi -->
+    <stroke
+        android:width="4dp"
+        android:color="@color/colorPrimaryDark"
+        android:dashWidth="15dp"
+        android:dashGap="15dp" />
+</shape>
