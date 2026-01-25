@@ -19,3 +19,22 @@
 # If you keep the line number information, uncomment this to
 # hide the original source file name.
 #-renamesourcefileattribute SourceFile
+
+# --- BouncyCastle core ---
+-keep class org.bouncycastle.** { *; }
+-dontwarn org.bouncycastle.**
+
+# --- BouncyCastle JSSE ---
+-keep class org.bouncycastle.jsse.** { *; }
+-dontwarn org.bouncycastle.jsse.**
+
+# --- SSL / TLS ---
+-keep class javax.net.ssl.** { *; }
+-keep class javax.security.** { *; }
+
+-keep class org.conscrypt.** { *; }
+-dontwarn org.conscrypt.**
+
+# --- OpenJSSE ---
+-keep class org.openjsse.** { *; }
+-dontwarn org.openjsse.**

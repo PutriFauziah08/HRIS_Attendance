@@ -17,6 +17,7 @@ import android.widget.Button;
 import android.widget.EditText;
 import android.widget.ImageView;
 import android.widget.LinearLayout;
+import android.widget.Spinner;
 import android.widget.TextView;
 
 import androidx.activity.EdgeToEdge;
@@ -68,6 +69,8 @@ public class AttendanceRequestInputActivity extends AppCompatActivity implements
 
     private ImageView btnBack;
     private AutoCompleteTextView actvTypeRequest;
+
+    private Spinner spinnerTypeRequest;
 
     private Button btnSubmit;
 
@@ -128,13 +131,24 @@ public class AttendanceRequestInputActivity extends AppCompatActivity implements
         btnBack = (ImageView) findViewById(R.id.btnBack);
         btnBack.setOnClickListener(this);
 
-        actvTypeRequest = findViewById(R.id.actvTypeRequest);
+//        actvTypeRequest = findViewById(R.id.actvTypeRequest);
 
-        ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
-                android.R.layout.simple_dropdown_item_1line, requestTypes);
+//        ArrayAdapter<String> adapter = new ArrayAdapter<>(this,
+//                android.R.layout.simple_dropdown_item_1line, requestTypes);
+//
+//        actvTypeRequest.setAdapter(adapter);
+//        actvTypeRequest.setOnClickListener(v -> actvTypeRequest.showDropDown());
 
-        actvTypeRequest.setAdapter(adapter);
-        actvTypeRequest.setOnClickListener(v -> actvTypeRequest.showDropDown());
+        spinnerTypeRequest = findViewById(R.id.spinnerTypeRequest);
+
+        ArrayAdapter<String> adapter = new ArrayAdapter<>(
+                this,
+                android.R.layout.simple_spinner_item,
+                requestTypes
+        );
+        adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
+        spinnerTypeRequest.setAdapter(adapter);
+
 
         token = "Bearer " + GlobalVar.token;
 
@@ -206,11 +220,17 @@ public class AttendanceRequestInputActivity extends AppCompatActivity implements
                     }
                 }
 
-                actvTypeRequest.setText(typeLabel, false);
-                actvTypeRequest.setEnabled(false);
-                actvTypeRequest.setFocusable(false);
-                actvTypeRequest.setClickable(false);
-                actvTypeRequest.setDropDownHeight(0);
+//                actvTypeRequest.setText(typeLabel, false);
+//                actvTypeRequest.setEnabled(false);
+//                actvTypeRequest.setFocusable(false);
+//                actvTypeRequest.setClickable(false);
+//                actvTypeRequest.setDropDownHeight(0);
+
+                spinnerTypeRequest.setSelection(
+                        ((ArrayAdapter) spinnerTypeRequest.getAdapter()).getPosition(typeLabel)
+                );
+                spinnerTypeRequest.setEnabled(false);
+
 
                 etDescription.setText(item.getDescription());
             } catch (ParseException e) {
@@ -295,7 +315,9 @@ public class AttendanceRequestInputActivity extends AppCompatActivity implements
                 e.printStackTrace();
             }
 
-            String typeRequestText = actvTypeRequest.getText().toString().trim();
+//            String typeRequestText = actvTypeRequest.getText().toString().trim();
+            String typeRequestText = spinnerTypeRequest.getSelectedItem().toString();
+
             String typeRequestValue = "";
             switch (typeRequestText) {
                 case "Annual Leave":

@@ -111,23 +111,15 @@
                 android:textStyle="bold"
                 android:layout_marginTop="20dp"/>
 
-            <com.google.android.material.textfield.TextInputLayout
-                android:id="@+id/layoutTypeRequest"
+            <Spinner
+                android:id="@+id/spinnerTypeRequest"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="Select Request Type">
+                android:spinnerMode="dropdown"
+                android:background="@android:drawable/btn_dropdown"
+                android:padding="12dp"/>
 
-                <AutoCompleteTextView
-                    android:id="@+id/actvTypeRequest"
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:inputType="none"
-                    android:focusable="true"
-                    android:clickable="true"
-                    android:textColor="@color/black"
-                    android:textSize="14sp"/>
-            </com.google.android.material.textfield.TextInputLayout>
 
             <TextView
                 android:id="@+id/tvDescription"
