@@ -15,7 +15,7 @@
     <ImageView
         android:id="@+id/imgSignin"
         android:layout_width="match_parent"
-        android:layout_height="300dp"
+        android:layout_height="280dp"
         android:src="@drawable/img_attendance_clear"
         android:layout_margin="24dp"/>
 
@@ -25,7 +25,7 @@
         android:layout_height="match_parent"
         android:orientation="vertical"
         android:padding="24dp"
-        android:layout_marginTop="20dp"
+        android:layout_marginTop="10dp"
         android:background="@drawable/bg_card_yellow">
 
         <TextView
@@ -37,7 +37,6 @@
             android:textStyle="bold"
             android:textAlignment="center"
             android:textColor="@color/black"
-            android:layout_marginTop="20dp"
             android:layout_alignParentTop="true"/>
 
 
@@ -49,20 +48,20 @@
             android:textSize="14sp"
             android:textStyle="bold"
             android:textColor="@color/black"
-            android:layout_above="@+id/etEmail"
+            android:layout_below="@+id/tvSignin"
             android:layout_marginTop="10dp"/>
 
         <EditText
             android:id="@+id/etEmail"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_above="@id/tvPassword"
             android:inputType="textEmailAddress|textNoSuggestions"
             android:textColor="@color/black"
             android:textSize="14sp"
             android:singleLine="true"
             android:longClickable="false"
             android:layout_marginTop="10dp"
+            android:layout_below="@+id/tvEmail"
             />
 
         <TextView
@@ -73,37 +72,32 @@
             android:textSize="14sp"
             android:textColor="@color/black"
             android:textStyle="bold"
-            android:layout_above="@+id/etPassword"
+            android:layout_below="@+id/etEmail"
             android:layout_marginTop="20dp"/>
 
         <EditText
             android:id="@+id/etPassword"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_above="@id/btnLogin"
             android:inputType="textPassword|textNoSuggestions|textVisiblePassword"
             android:textColor="@color/black"
             android:textSize="14sp"
             android:singleLine="true"
             android:longClickable="false"
             android:layout_marginTop="10dp"
-            android:layout_marginBottom="30dp" />
+            android:layout_marginBottom="30dp"
+            android:layout_below="@+id/tvPassword"/>
 
         <Button
             android:id="@+id/btnLogin"
             android:layout_width="match_parent"
             android:layout_height="60dp"
             android:layout_alignParentBottom="true"
-            android:layout_marginBottom="40dp"
             android:text="Sign In"
             android:textSize="16sp"
             android:textColor="@color/black"
             android:backgroundTint="@color/colorPrimaryDark" />
 
     </RelativeLayout>
-
-
-
-
 
 </LinearLayout>
